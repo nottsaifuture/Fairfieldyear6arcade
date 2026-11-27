@@ -157,7 +157,7 @@
 
   <div id="topbar">
     <div class="stat"><div class="lbl">SCORE</div><div class="val" id="scoreval">0</div></div>
-    <div class="stat mid"><div class="lbl">FOUND</div><div class="val" id="foundval">0/12</div></div>
+    <div class="stat mid"><div class="lbl">FOUND</div><div class="val" id="foundval">0/10</div></div>
     <div class="stat right"><div class="lbl">TIME</div><div class="val" id="timeval">0:00</div></div>
   </div>
   <button id="hintbtn">&#128161; HINT <span id="hintsleft">3</span></button>
@@ -253,7 +253,7 @@ var $=function(id){return document.getElementById(id);};
 
      {start:'YYYY-MM-DD', title:'Week 5 - Space', words:[
         {w:'PLANET', d:'a large world that goes around a star'},
-        ... as many as you like — this list has twelve ...
+        ... as many as you like — the lists so far hold ten or twelve ...
      ]},
 
    * start  = the MONDAY the list goes live (the game picks the newest list
@@ -262,17 +262,41 @@ var $=function(id){return document.getElementById(id);};
    * d      = a short kid-friendly meaning (shown when the word is found).
    ======================================================================= */
 var WEEKS=[
+  {start:'2026-11-23', title:'Week 10 · Words Ending in -ably and -ibly', words:[
+    {w:'VISIBLY',     d:'in a way that can clearly be seen'},
+    {w:'TERRIBLY',    d:'very badly, or very much indeed'},
+    {w:'SUITABLY',    d:'in a way that is right for the occasion'},
+    {w:'AUDIBLY',     d:'loudly enough to be heard'},
+    {w:'PROBABLY',    d:'most likely, though not completely certain'},
+    {w:'POSSIBLY',    d:'perhaps — it might happen, but it might not'},
+    {w:'MISERABLY',   d:'in a very unhappy way'},
+    {w:'INCREDIBLY',  d:'amazingly, or almost too hard to believe'},
+    {w:'PREFERABLY',  d:'ideally, if you are given the choice'},
+    {w:'COMFORTABLY', d:'in a relaxed and easy way, without any strain'}
+  ]},
+  {start:'2026-11-16', title:'Week 9 · Words Ending in -ism', words:[
+    {w:'RACISM',     d:'treating people unfairly because of their skin colour or where they come from'},
+    {w:'TOURISM',    d:'the business of people travelling to visit places on holiday'},
+    {w:'TRUISM',     d:'something so obviously true that it hardly needs saying'},
+    {w:'MAGNETISM',  d:'the force that makes magnets pull together or push apart'},
+    {w:'ORGANISM',   d:'any living thing, such as an animal, a plant or a tiny microbe'},
+    {w:'OPTIMISM',   d:'looking on the bright side and expecting good things to happen'},
+    {w:'MECHANISM',  d:'the set of moving parts that makes a machine work'},
+    {w:'VANDALISM',  d:'damaging or spoiling someone else\'s property on purpose'},
+    {w:'SPECIALISM', d:'a subject or skill that someone knows a great deal about'},
+    {w:'CRITICISM',  d:'saying what you think is wrong or not good enough about something'}
+  ]},
   {start:'2026-11-09', title:'Week 8 · Words Ending in -ate', words:[
-    {w:'CLIMATE',     d:'the usual weather a place has over a long time'},
-    {w:'HESITATE',    d:'to pause before doing or saying something because you are unsure'},
-    {w:'FORTUNATE',   d:'lucky, or having good things happen to you'},
-    {w:'GENERATE',    d:'to make or produce something, such as electricity or ideas'},
-    {w:'DELICATE',    d:'easily broken or damaged, so it needs careful handling'},
-    {w:'CELEBRATE',   d:'to do something enjoyable because of a special occasion'},
-    {w:'CHOCOLATE',   d:'a sweet brown food made from cocoa beans'},
-    {w:'INDICATE',    d:'to show or point something out'},
-    {w:'IMMEDIATE',   d:'happening straight away, with no waiting'},
-    {w:'PARTICIPATE', d:'to join in and take part in something'}
+    {w:'ESTIMATE',    d:'to work out roughly how much there is, without counting exactly'},
+    {w:'SEPARATE',    d:'to move or keep things apart from each other'},
+    {w:'DESOLATE',    d:'empty, bare and lonely, with nobody about'},
+    {w:'ELABORATE',   d:'very detailed, with lots of carefully made parts'},
+    {w:'DUPLICATE',   d:'an exact copy of something'},
+    {w:'ALTERNATE',   d:'to take turns, one after the other'},
+    {w:'DELIBERATE',  d:'done on purpose, not by accident'},
+    {w:'COORDINATE',  d:'to make different things or people work smoothly together'},
+    {w:'ASSOCIATE',   d:'to link one thing with another in your mind'},
+    {w:'APPROXIMATE', d:'almost exact, but not quite'}
   ]},
   {start:'2026-10-12', title:'Week 7 · Words Beginning with Su-', words:[
     {w:'SUFFER',      d:'to feel pain or go through something unpleasant'},
